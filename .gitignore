@@ -1,0 +1,13 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+
+*.tfvars
+*.tfvars.json
+
+# Credentials files
+.terraform.lock.hcl
+crash.log
+
+# Mac system files
+.DS_Store
